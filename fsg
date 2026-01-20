@@ -1,0 +1,572 @@
+[33mcommit ea4b3bd0fc1e598654cde599d3c205617c6521cc[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Sanzhar <firebase202@gmail.com>
+Date:   Tue Jan 20 03:03:40 2026 +0100
+
+    first
+
+[33mcommit 558adf4815d3149045bdf8f0f43f5c79a2576003[m
+Merge: b126d5d a9b6084
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Jan 11 18:07:19 2026 +0000
+
+    Add documents view switcher
+    
+    Implement Documents view for the Assistant page:
+    - Add DocumentsView component with Russian UI for documents grid
+    - Wire navigation: clicking Документы loads Documents view in main area
+    - Keep existing assistant UI intact; no content changes to other sections
+    - Ensure dark theme and card grid match reference styling
+    
+    X-Lovable-Edit-ID: edt-e1dce523-fbaf-4acb-91aa-c8cc58315679
+
+[33mcommit a9b6084173f8c9042e84a300e5f2d3fab310cd12[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Jan 11 18:07:18 2026 +0000
+
+    Changes
+
+[33mcommit b126d5d8582cde98e9f57b06c61a854550fb009d[m
+Merge: 36c1285 1ad2f89
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:55:54 2026 +0000
+
+    Update brand logo usage
+    
+    Replace header/footer logos with new PNG asset at transparent background; adjust header to ~24–28px height, ensure crisp rendering; keep layout and backgrounds unchanged.
+    
+    X-Lovable-Edit-ID: edt-77d37924-0128-402d-8a20-f3bb6b9cf756
+
+[33mcommit 1ad2f890465d5bcf4c6480733492c56e13cd5898[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:55:34 2026 +0000
+
+    Changes
+
+[33mcommit f995ffb8c22a6c73b1cee401e0fd76831bc50971[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:55:29 2026 +0000
+
+    Changes
+
+[33mcommit 36c128548f4f364692ebe6983b56343616292bf3[m
+Merge: 63a753d f275835
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:45:51 2026 +0000
+
+    Use PNG logo for header/footer
+    
+    Replace header/footer logo with 4K PNG and scale to h-7 w-auto for header; keep transparent background and proper sizing.
+    
+    X-Lovable-Edit-ID: edt-dceaeedf-c1a6-47fd-a675-f39d37103e7c
+
+[33mcommit f2758356b0d00ff17d228071b4d43163e0ee3084[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:45:49 2026 +0000
+
+    Changes
+
+[33mcommit 63a753d024ff82044aae06defa562c0b390ee2da[m
+Merge: 4cab08b b730251
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:32:52 2026 +0000
+
+    Increase header logo size
+    
+    Make Femida AI logo in header slightly larger (h-10 w-10) for better visibility while keeping layout intact.
+    
+    X-Lovable-Edit-ID: edt-ed367e8d-4e38-414e-afef-e1a4e995211f
+
+[33mcommit b730251a50ad57aa0b04b96bc1f569313aee049d[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:32:51 2026 +0000
+
+    Changes
+
+[33mcommit 4cab08b9a98f15c4baf85577a924b752ada0b0fb[m
+Merge: d2533a0 20232c4
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:26:57 2026 +0000
+
+    Add Femida AI logo
+    
+    Replace placeholder with official SVG
+    - Add femida-logo.svg to assets
+    - Use logo in header and footer (replace placeholder icon)
+    
+    X-Lovable-Edit-ID: edt-1426caad-7b95-467e-b1c8-7689dd43f98c
+
+[33mcommit 20232c4c9b63b1b558fe7bf3e26e5062eec4b4cf[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:26:57 2026 +0000
+
+    Changes
+
+[33mcommit d2533a0524b85107f638dcc6299f886dc2863340[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:24:18 2026 +0000
+
+    Reverted to commit 5edb7ce3891788b1cc31127864cdf0a49d8fadb4
+
+[33mcommit 8a48d3b451aeb144c62f30aec0b691b337979674[m
+Merge: ce92d4f 9e9244e
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:22:45 2026 +0000
+
+    Replace logo with Femida AI SVG
+    
+    Swap placeholder F logo to the provided Femida AI SVG across header, footer, and all instances. Ensure transparent background on dark UI and preserve SVG integrity. Do not modify colors or add backgrounds.
+    
+    X-Lovable-Edit-ID: edt-e798cbf3-f384-4143-9d7f-a5cf07c21445
+
+[33mcommit 9e9244e124c8b50f7483c4ed6f04140be6e68e2e[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:22:44 2026 +0000
+
+    Changes
+
+[33mcommit ce92d4f77c57308f39af5eb5bee1b87d8142322e[m
+Merge: 5edb7ce d18bc08
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:16:32 2026 +0000
+
+    Replace logo with Femida AI SVG
+    
+    Replace all instances of the placeholder F logo with the new Femida AI SVG across header and footer (and any other occurrences). Update header and footer to reference public/femida-logo.svg. Ensure proper sizing and alt text remain. Remove old placeholder usage.
+    
+    X-Lovable-Edit-ID: edt-c47e161d-1217-475a-a965-6374340737d7
+
+[33mcommit d18bc08d6a8b14654b5216d10942a241937602d6[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 18:16:31 2026 +0000
+
+    Changes
+
+[33mcommit 5edb7ce3891788b1cc31127864cdf0a49d8fadb4[m
+Merge: 9cb83f0 7a6cd1b
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:23:13 2026 +0000
+
+    Narrow assistant preview width
+    
+    Adjust the ProductShowcase container to reduce horizontal width to align with landing page grid, keeping height and internal layout intact for a balanced, immersive product view.
+    
+    X-Lovable-Edit-ID: edt-dedb12cc-d306-46f6-9c51-58a78e87a402
+
+[33mcommit 7a6cd1b204a1a78be0c611d1cfda4244841e1367[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:23:12 2026 +0000
+
+    Changes
+
+[33mcommit 9cb83f085aeb8364c1fd117d36286a12c4aa1639[m
+Merge: c787e53 3e2db67
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:17:19 2026 +0000
+
+    Expand product showcase width
+    
+    Make the assistant preview full-width, immersive, and full-height by removing width constraints, increasing height to 70–80% of viewport, and softening card framing to resemble a live app UI rather than a marketing widget. Adjust layout to span nearly full viewport with minimal side margins, using a full-width container and larger min-height, while preserving existing content and structure.
+    
+    X-Lovable-Edit-ID: edt-b20829e9-6940-4df0-aadd-325c69e53787
+
+[33mcommit 3e2db67cb4e6224a654a936fd26e359b487a83ee[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:17:19 2026 +0000
+
+    Changes
+
+[33mcommit c787e53bac70d12521c13661520d73bc602e6f85[m
+Merge: c7b2a3f 5954aaf
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:02:08 2026 +0000
+
+    Mimic Assistant UI look
+    
+    Replace ProductShowcase with Assistant-like layout:
+    - Update left sidebar and main area backgrounds to match dark Assistant theme
+    - Rework main content to display welcome state with greeting and four action cards
+    - Remove icons next to items in Недавние дела and adjust spacing
+    - Align typography and spacing to Assistant UI without changing logic
+    
+    X-Lovable-Edit-ID: edt-1dffc4ee-cf10-4f72-80f1-adf66bee1991
+
+[33mcommit 5954aaf9a3d3325a25ea18874a704f000fd15e57[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 16:02:07 2026 +0000
+
+    Changes
+
+[33mcommit c7b2a3fde43a1090f009cd92808e1069ec97d9ad[m
+Merge: c81daac f2b38a7
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 15:33:28 2026 +0000
+
+    Add Docs & Automations sidebar
+    
+    Refactor left sidebar in Assistant mock to include new sections Документы and Автоматизации above Новое дело, update item list to match Harvey-style and ensure structure aligns with the Assistant interface. Also remove non-existing items and adjust icons and labels accordingly.
+    
+    X-Lovable-Edit-ID: edt-fac0c929-ba51-4a19-8b00-9ec1884f89c3
+
+[33mcommit f2b38a7ec03cba3bb699cd7cdf0468a9be71e54e[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 15:33:28 2026 +0000
+
+    Changes
+
+[33mcommit c81daac0ecfa455ff8f896c4b18a1a14f00cc41d[m
+Merge: 3c75cb9 b337108
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 15:02:45 2026 +0000
+
+    Fix testimonial layout alignment
+    
+    Adjust quotes and author blocks in Testimonials.tsx:
+    - Move/position quote icon to avoid overlap with text
+    - Ensure consistent author block (avatar, name, role) alignment across cards
+    - Reuse same structure for Card 2 with icon present
+    - Maintain existing content and styling outside the changed areas
+    
+    X-Lovable-Edit-ID: edt-e9736159-9b34-4920-a6f5-2ed9b01656c7
+
+[33mcommit b3371085738845e08287878f66ec45b2ae8cfd43[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Jan 8 15:02:45 2026 +0000
+
+    Changes
+
+[33mcommit 3c75cb942a2224754207179fcd4308b338a75937[m
+Merge: be8c7bd b782c82
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 19:06:33 2026 +0000
+
+    Update automations in sidebar
+    
+    Set specific automations to disabled, remove others, and reorder the list to match product requirements.
+    
+    X-Lovable-Edit-ID: edt-819860f8-5c6a-4d48-aacb-109b5e1bdd05
+
+[33mcommit b782c82053b9d304cc539bc62464e4c1649114ca[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 19:06:28 2026 +0000
+
+    Changes
+
+[33mcommit be8c7bdff1f79868223e8d56c48d440b78f3ef5a[m
+Merge: 3473a57 d0f6408
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:54:01 2026 +0000
+
+    Add Docs and Automations
+    
+    Add two new top-level sections to the Assistant sidebar: Документы and Автоматизации with nested automation items, placing Новое дело and Недавние дела accordingly; keep existing layout and styling.
+    
+    X-Lovable-Edit-ID: edt-e1c58448-dd7c-4585-994b-f5080e9456bc
+
+[33mcommit d0f6408bcefc2903c07bc61409ddcc57cfde31ef[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:54:00 2026 +0000
+
+    Changes
+
+[33mcommit 3473a578b3c4565e426ead2eecf01631a3c0094e[m
+Merge: 0f86c43 0d346c6
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:30:40 2026 +0000
+
+    Remove header page label
+    
+    Remove the "Ассистент" label from the top header in the Assistant page to keep UI minimal.
+    
+    X-Lovable-Edit-ID: edt-1fa0c616-f330-47cf-b23e-8a1666afa712
+
+[33mcommit 0d346c6b0c0255b7ec6aba1adcb0dd7fa5553cf6[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:30:39 2026 +0000
+
+    Changes
+
+[33mcommit 0f86c430107124c4cc4e78ffa0e093eb8fa9044d[m
+Merge: c71108e 7ceb429
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:28:14 2026 +0000
+
+    Enhance top header in Assistant
+    
+    Add a new top header bar with brand “Femida”, a sidebar toggle, and a right-side label “Ассистент”; keep layout intact and enable collapsing/expanding the left sidebar while updating header text and styling to align with Harvey-style UI.
+    
+    X-Lovable-Edit-ID: edt-13279bfd-adda-42ac-a9a0-9884fd31d898
+
+[33mcommit 7ceb429acdb138bac0bc1e57defc1c4c40c553e5[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:28:13 2026 +0000
+
+    Changes
+
+[33mcommit c71108eb6635ea6a1cd8c2e3344e87ecbbb99b21[m
+Merge: 5618388 16709cb
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:14:03 2026 +0000
+
+    Перевести оставшийся текст на русском
+    
+    Обновляет интерфейс помощника: заменить оставшиеся английские лейблы в Assistant на русский без изменения макета, сохраняя стиль и логику. Обновлено Left Sidebar кнопки и заголовки, статус пользователя, тексты карточек и подсказки, без изменений в разметке.
+    
+    X-Lovable-Edit-ID: edt-664eb552-d3f4-4d36-b62a-fcb3aedb9ac2
+
+[33mcommit 16709cb597f46b876401f7f1c3c17e126412ada4[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:14:02 2026 +0000
+
+    Changes
+
+[33mcommit 561838846f9ce92c6d6e0b630f175f157b4a91f0[m
+Merge: a5f9d63 30fe0e5
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:11:06 2026 +0000
+
+    Skip auth redirect
+    
+    Redirect Войти to /assistant directly; remove fake auth flow and bypass authentication so clicking sign-in opens the Assistant page immediately. Update header navigation accordingly.
+    
+    X-Lovable-Edit-ID: edt-9c69ca00-4e84-4038-af08-cb560226d1fd
+
+[33mcommit 30fe0e5e01e179a7658a8a6eef864a59b413e31b[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:11:06 2026 +0000
+
+    Changes
+
+[33mcommit a5f9d6385586a1b57540e74ec08197b077be2456[m
+Merge: 07f131c e9b65d0
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:08:44 2026 +0000
+
+    Temporarily bypass login
+    
+    Implement demo-only authentication flow: clicking Войти on the login screen redirects to the Assistant page without validation, treating user as logged in for the session. No real auth, no credential storage, UI unchanged.
+    
+    X-Lovable-Edit-ID: edt-2ed77abc-05d3-4a0d-a8fa-0d8f625e0ab2
+
+[33mcommit e9b65d02443be0b7026bb2fa48643d1ba9c3f890[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 18:08:43 2026 +0000
+
+    Changes
+
+[33mcommit 07f131c3d220b0665c7cc1b9d5287172cfe6f715[m
+Merge: 48017b1 9cac993
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:54:06 2026 +0000
+
+    Add protected assistant UI
+    
+    Implement a new authenticated helper interface for Femida:
+    - Plan and partial UI for a protected /assistant page with a left sidebar and chat area
+    - Mock auth flow using localStorage (no backend)
+    - Create Auth context, login, signup, and protected routing scaffolding
+    - Prepare routes and components for a logged-in workspace based on reference styling
+    
+    X-Lovable-Edit-ID: edt-105eea19-92f8-4c4f-abbf-79ad532de90c
+
+[33mcommit 9cac9936685725b09367753a8c8275fcf29104b6[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:54:06 2026 +0000
+
+    Changes
+
+[33mcommit 48017b178b57064a2a0965ecf5efefcbe4085c8b[m
+Merge: c77a5ef eb0ca75
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:39:42 2026 +0000
+
+    Clean footer credits
+    
+    Remove "Создано с помощью ИИ, разработано для юридических профессионалов." from footer and center the copyright "© 2026 Femida AI. Все права защищены." at the bottom.
+    
+    X-Lovable-Edit-ID: edt-cefd6a82-e0da-4cff-95a4-cf132a3962c1
+
+[33mcommit eb0ca75a491b78f7bfbb75f6f6f2021e51077322[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:39:41 2026 +0000
+
+    Changes
+
+[33mcommit c77a5efab3d4c34fb51914876356a35173bd7e8d[m
+Merge: b773830 da42deb
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:39:17 2026 +0000
+
+    Remove trust line and adjust texts
+    
+    Update Hero subtitle to a concise Russian description and remove the trust badge under CTAs; update Footer description to match the new phrasing and year to 2026.
+    
+    X-Lovable-Edit-ID: edt-c859dae7-2da5-44e8-b38c-1954e98e7e03
+
+[33mcommit da42deb037b279bcdfc1210cd518d6f54abf3e1b[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:39:17 2026 +0000
+
+    Changes
+
+[33mcommit b773830c450096f34191fab65d2d165818b927b7[m
+Merge: b251047 3a278ae
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:37:15 2026 +0000
+
+    Update footer year to 2026
+    
+    - Change footer copyright year from 2024 to 2026 in src/components/landing/Footer.tsx
+    - Ensure "Нам доверяют более 500 юридических фирм по всему миру" remains under CTAs
+    
+    X-Lovable-Edit-ID: edt-b453e021-6f40-4d12-b4bb-0aa1e948fc81
+
+[33mcommit 3a278aee64a32f42e6e71b22d8de32cac75fc02e[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:37:14 2026 +0000
+
+    Changes
+
+[33mcommit b251047beef09026ca2a4053705fd5124413dfa2[m
+Merge: 443955b 9f9addc
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:36:07 2026 +0000
+
+    Remove footer icons
+    
+    Remove hero badge
+    
+    - Eliminate social icons from the footer description
+    - Remove the "Юридический ассистент" badge from the hero section
+    
+    X-Lovable-Edit-ID: edt-4f4ad487-9bbb-4c17-bd24-5f17eba2de82
+
+[33mcommit 9f9addc7db25b96b8731542a6e45cfdd8a19d70e[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:36:06 2026 +0000
+
+    Changes
+
+[33mcommit 443955bd6cae6b95bffc2f8aaf738d3bc327d36b[m
+Merge: 2397978 b8808fc
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:34:15 2026 +0000
+
+    Убрать Ресурсы из футера
+    
+    Удалил раздел Ресурсы из футера footerLinks в Footer.tsx, чтобы не отображать пункты документации, API и поддержки.
+    
+    X-Lovable-Edit-ID: edt-145468d5-2f0a-4234-b4d4-8244e38e068c
+
+[33mcommit b8808fc0a92c226baf8e4eecd21f33c480deb85f[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:34:14 2026 +0000
+
+    Changes
+
+[33mcommit 239797821740ed095c53ff53df7139dc610f1ea9[m
+Merge: 5ed5061 c61f789
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:32:58 2026 +0000
+
+    Удалить раздел Ресурсы из навигации
+    
+    Обновил Header.tsx, убрав пункт меню "Ресурсы" и соответствующую ссылку (#resources) из навигационного массива. Теперь навигация отображает Платформа, Решения, Клиенты, Безопасность и О нас.
+    
+    X-Lovable-Edit-ID: edt-c8e938e2-2286-49d7-b1fa-26ff8e5dd54f
+
+[33mcommit c61f7895dfdf5e1b7d9b510fb7d20ca13dd5b7bd[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:32:57 2026 +0000
+
+    Changes
+
+[33mcommit 5ed50614695c01faee4e81db5fecc88fa770c471[m
+Merge: 48ff327 dd1713c
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:31:54 2026 +0000
+
+    Перевести страницу на русский
+    
+    Translate the landing page content to Russian across components, updating headers, nav, hero, features, testimonials, and footer text. Replace UI labels and placeholders with Russian, adjust section titles and button texts accordingly.
+    
+    X-Lovable-Edit-ID: edt-0411369e-7787-49e2-8905-2742eba7fd06
+
+[33mcommit dd1713c3c80311bba5c70498d6dc9c1e706d8755[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:31:54 2026 +0000
+
+    Changes
+
+[33mcommit 48ff327552d79f95bc7b897de549020bba565265[m
+Merge: 423dc25 e9cc9ea
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:29:16 2026 +0000
+
+    Update Russian feature cards
+    
+    Translate and replace the Features section cards with four Russian items, matching layout and icons, updating header text accordingly.
+    
+    X-Lovable-Edit-ID: edt-fe25cba1-75f5-4dbb-b752-05db452be5aa
+
+[33mcommit e9cc9ea2e16092fa88e8b2e48a4c5da9eba5e9d6[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:29:15 2026 +0000
+
+    Changes
+
+[33mcommit 423dc25dd81010f153c50f4dd98e272b7a7c9db6[m
+Merge: 8231d6d 58bcc2c
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:25:45 2026 +0000
+
+    Remove pricing section
+    
+    Remove the Pricing component usage and import from the landing page to make the pricing section static-free. Update Index.tsx to stop rendering <Pricing /> and remove its import.
+    
+    X-Lovable-Edit-ID: edt-be67026f-1e09-4761-82f5-2bbb6cee32a1
+
+[33mcommit 58bcc2c3655454862b45bd3095a801e387c63a1f[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:25:44 2026 +0000
+
+    Changes
+
+[33mcommit 8231d6dd57f7e48867753dd0e88edb472a1a8081[m
+Merge: cc8f6d1 9047882
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:24:06 2026 +0000
+
+    Remove FAQ section
+    
+    Eliminate the FAQ component from the landing page by removing its import and usage in src/pages/Index.tsx. Also stop rendering the FAQ section in the main content.
+    
+    X-Lovable-Edit-ID: edt-bd50478d-866d-44f0-b58a-536b7b37e0f7
+
+[33mcommit 90478827c742cb70b462e97aacbbaf7960e1959f[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:24:05 2026 +0000
+
+    Changes
+
+[33mcommit cc8f6d171d5790ced26b7f94b7c3ad554cd97329[m
+Merge: bebc3a2 d1b8038
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:16:48 2026 +0000
+
+    Build Femida landing page
+    
+    Implement full dark-theme landing page for Femida AI with multiple landing sections and components (Header, Hero, ProductShowcase, Features, HowItWorks, Testimonials, Pricing, FAQ, Footer) and update global styles and index page wiring.
+    
+    X-Lovable-Edit-ID: edt-83a2c72e-4a4b-4a45-bc46-ee03aa242ec8
+
+[33mcommit d1b8038031f86de318e658673ea87f2945d138af[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Jan 6 17:16:48 2026 +0000
+
+    Changes
+
+[33mcommit bebc3a20293ac91b6825568be9db621972c8695b[m
+Author: Lovable <noreply@lovable.dev>
+Date:   Wed Jan 1 00:00:00 2025 +0000
+
+    template: new_style_vite_react_shadcn_ts
